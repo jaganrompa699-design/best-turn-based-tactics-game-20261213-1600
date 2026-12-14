@@ -1,0 +1,38 @@
+/* Emberfall Banner — page shell. The game itself is one 1280x720 canvas,
+   scaled to fit the window while keeping its aspect ratio. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #120d08;
+  color: #e8dcc0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+}
+#game {
+  width: min(1280px, 100vw - 20px, calc((100vh - 60px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(200, 164, 90, 0.35);
+  cursor: pointer;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+#fallback {
+  margin: 0;
+  font-size: 13px;
+  font-style: italic;
+  color: #a89878;
+  text-align: center;
+}
